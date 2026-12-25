@@ -1,21 +1,31 @@
-# Hi 👋, I'm MohammadHasan Negahban
+# Hasan Negahban
 
-### Backend Developer
+**Python backend developer · Tehran, Iran**
 
-- 🔭 I'm currently working on **My personal project RadarKala**
+I build REST APIs with Django and teach Python and web development at Aiolearn. My work focuses on how applications store, retrieve and validate data.
 
-- 🌱 I'm currently learning **Write telegram bot, Web scraping**
+## Selected work
 
-- 👯 I'm looking to collaborate on **RadarKala**
+### [NooraGalary](https://github.com/mohammad767/NooraGalary) · 3D art gallery
 
-- 📫 How to reach me **t.me/HasanwithN2**
+How do you move a painting without editing the painting itself? A placement record ties the artwork to a room and stores its position, rotation and scale. A Django API delivers the layout to a React and Three.js client.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/mohammad767" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mohammad767" height="30" width="40" /></a>
-<a href="https://instagram.com/im.mrhasan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="im.mrhasan" height="30" width="40" /></a>
-</p>
+[Visit the gallery](https://noora-gallery-web.onrender.com/) · [Explore the snapshot API](https://noora-gallery.onrender.com/api/v1/galleries/noora-gallery/snapshot/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/csharp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cs" alt="csharp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/redis" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=redis" alt="redis" width="40" height="40"/> </a></p>
+### Real estate CRM · Private project
 
+I combined PostgreSQL full-text search with price and area filters, cached repeated queries in Redis and tracked changes to property prices. The API supports phone verification and JWT authentication.
+
+### [Online shop](https://github.com/mohammad767/online-shop) · Django
+
+A smaller project exploring how a shopping basket keeps quantities and totals consistent between requests.
+
+## Tools I use
+
+- **APIs** — Python, Django, Django REST Framework, pytest
+- **Data** — PostgreSQL, Redis
+- **Development and deployment** — Linux, Git, Docker Compose
+
+I'm exploring platform engineering through deployment automation and Linux administration.
+
+[LinkedIn](https://www.linkedin.com/in/hasan-negahban-593b84358/) · [Telegram](https://t.me/HasanwithN2)
