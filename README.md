@@ -28,4 +28,4 @@ A smaller project exploring how a shopping basket keeps quantities and totals co
 
 I'm exploring platform engineering through deployment automation and Linux administration.
 
-[LinkedIn](https://www.linkedin.com/in/hasan-negahban-593b84358/) · [Telegram](https://t.me/HasanwithN2)
+[LinkedIn](https://www.linkedin.com/in/hasan-negahban/) · [Telegram](https://t.me/HasanwithN2)
