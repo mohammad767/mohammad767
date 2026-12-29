@@ -12,13 +12,19 @@ How do you move a painting without editing the painting itself? A placement reco
 
 [Visit the gallery](https://noora-gallery-web.onrender.com/) · [Explore the snapshot API](https://noora-gallery.onrender.com/api/v1/galleries/noora-gallery/snapshot/)
 
+### [Smartphone Recommendation System](https://github.com/mohammad767/Smartphone-Recommendation-System) · Persian-language product recommendation
+
+A Django and Next.js application that combines a phone catalog, budget-based recommendations, model and variant comparisons, and background price synchronization with Celery. The repository documents local setup, API behavior and validation.
+
 ### Real estate CRM · Private project
 
 I combined PostgreSQL full-text search with price and area filters, cached repeated queries in Redis and tracked changes to property prices. The API supports phone verification and JWT authentication.
 
-### [Online shop](https://github.com/mohammad767/online-shop) · Django
+## Prototypes and learning projects
 
-A smaller project exploring how a shopping basket keeps quantities and totals consistent between requests.
+- [RadarKala](https://github.com/mohammad767/RadarKala) — early Django foundation for planned price monitoring and notifications.
+- [Phone Price Tracker](https://github.com/mohammad767/PhonePriceTraking) — Python price tracking and JSON storage practice.
+- Earlier work includes a Django blog and independent Python and C# exercises.
 
 ## Tools I use
 
